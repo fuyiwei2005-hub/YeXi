@@ -1,0 +1,317 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover, interactive-widget=resizes-content">
+<meta name="theme-color" content="#17110d">
+<meta name="referrer" content="no-referrer">
+<title>夜栖 · Night Haven | 我的数字小屋</title>
+<meta name="description" content="夜栖 · 一间可旋转的原木小屋，用家具收纳待办、清单和饮品记录。">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns=%27http://www.w3.org/2000/svg%27 viewBox=%270 0 48 48%27%3E%3Crect fill=%27%232a1911%27 width=%2748%27 height=%2748%27 rx=%2711%27/%3E%3Cpath d=%27M31 8a17 17 0 1 0 8 25A18 18 0 0 1 31 8%27 fill=%27%23f7d292%27/%3E%3C/svg%3E">
+<style>__STYLE__</style>
+</head>
+<body>
+<svg xmlns="http://www.w3.org/2000/svg" width="0" height="0" class="sprite" aria-hidden="true">
+ <defs>
+  <filter id="roomTint" x="0" y="0" width="100%" height="100%" color-interpolation-filters="sRGB"><feComponentTransfer><feFuncR id="tintR" type="linear" slope="1"/><feFuncG id="tintG" type="linear" slope="1"/><feFuncB id="tintB" type="linear" slope="1"/></feComponentTransfer></filter>
+ <symbol id="i-full" viewBox="0 0 24 24"><path d="M3 9V4h5m8 0h5v5M3 15v5h5m8 0h5v-5"/></symbol>
+ <symbol id="i-measure" viewBox="0 0 24 24"><path d="m2 16 14-14 6 6-14 14z M13 5l4 4M9 9l2 2M5 13l4 4"/></symbol>
+ <symbol id="i-info" viewBox="0 0 24 24"><path d="M3 3h18v18H3z M3 10h8V3M16 21v-7h5"/></symbol>
+ <symbol id="i-side" viewBox="0 0 24 24"><rect x="3" y="4" width="18" height="16" rx="2"/><path d="M3 12h18M10 8h4m-4 8h4M6 20v2m12-2v2"/></symbol>
+ <symbol id="i-tree" viewBox="0 0 24 24"><path d="M2 21h20M5 20v-8h10v8M7 12V6m9 6V5M8 5h12M13 9h7M4 6h6M8 20v-3a2 2 0 0 1 4 0v3m7-11v5"/><circle cx="19" cy="15" r="1"/></symbol>
+ <symbol id="i-hammock" viewBox="0 0 24 24"><path d="M2 20h20M4 20V5m16 15V5M2 5h4m12 0h4M4 7c5 6 11 6 16 0-3 13-13 13-16 0Z"/></symbol>
+ <symbol id="i-treats" viewBox="0 0 24 24"><rect x="5" y="6" width="14" height="15" rx="3"/><rect x="6" y="3" width="12" height="3" rx="1.5"/><path d="M12 13c3 0 4 4 2 4h-4c-2 0-1-4 2-4ZM9 12h.1m5.9 0h.1M11 10h.1M13 10h.1"/></symbol>
+ <symbol id="i-toys" viewBox="0 0 24 24"><path d="M3 10h18l-2 10H5ZM8 14h8M8 17h8M12 10c0-6-8-6-8 0m10 0 1-5a2 2 0 0 1 4 1l-2 4"/></symbol>
+ <symbol id="i-tasks" viewBox="0 0 24 24"><path d="m2.5 6 1.7 1.7L7.5 4M11 6h10M2.5 12l1.7 1.7 3.3-3.6M11 12h10M2.5 18l1.7 1.7 3.3-3.6M11 18h10"/></symbol>
+ <symbol id="i-dot" viewBox="0 0 24 24"><circle cx="12" cy="12" r="8.2"/><circle cx="12" cy="12" r="3.3" fill="currentColor" stroke="none"/></symbol>
+ <symbol id="i-next" viewBox="0 0 24 24"><path d="m8.5 4.5 7.5 7.5-7.5 7.5"/></symbol>
+ <symbol id="i-reset" viewBox="0 0 24 24"><path d="M4 10a8.5 8.5 0 1 1 2.1 7.9M4 4v6h6"/></symbol>
+ <symbol id="i-close" viewBox="0 0 24 24"><path d="m5.5 5.5 13 13m-13 0 13-13"/></symbol>
+ <symbol id="i-add" viewBox="0 0 24 24"><path d="M12 5v14M5 12h14"/></symbol>
+ <symbol id="i-edit" viewBox="0 0 24 24"><path d="M4 20l4.2-.7L20 7.4a1.8 1.8 0 0 0 0-2.6L19.1 4a1.9 1.9 0 0 0-2.7 0L4.7 15.8zM14.5 6l3.6 3.5"/></symbol>
+ <symbol id="i-trash" viewBox="0 0 24 24"><path d="M3 6h18M9 6V3h6v3m-10 0 1.4 14h11.2l1.4-14m-9 4v6m4-6v6"/></symbol>
+ <symbol id="i-check" viewBox="0 0 24 24"><path d="m4 12 5.2 5.2L20 6.4"/></symbol>
+ <symbol id="i-up" viewBox="0 0 24 24"><path d="M5.5 18.5 18 6M6.5 6H18v11.5"/></symbol>
+ <symbol id="i-book" viewBox="0 0 24 24"><path d="M19 3H7a3 3 0 0 0-3 3v12a3 3 0 0 0 3 3h12v-3.8H7.2c-3.5 0-3.6 3.8 0 3.8M19 3v14M9 3v8l2.6-1.9L14 11V3"/></symbol>
+ <symbol id="i-down" viewBox="0 0 24 24"><path d="M12 3v12m-5-5 5 5 5-5M4 16v4h16v-4"/></symbol>
+ <symbol id="i-upload" viewBox="0 0 24 24"><path d="M12 15V3m-5 5 5-5 5 5M4 16v4h16v-4"/></symbol>
+ <symbol id="i-tea" viewBox="0 0 24 24"><rect x="3.5" y="3" width="17" height="16.8" rx="1.1"/><path d="M5 20v1.5M19 20v1.5M4 12.5h16m-8 0v7M4 9h16M6.5 6h3l-.5 2.8H7zM14 6h3l-.5 2.8h-2zM9.5 15v1.6m5-1.6v1.6"/></symbol>
+ <symbol id="i-left" viewBox="0 0 24 24"><path d="M2 5h20M3.5 5v14H14V5M4 12h10m-6.6-3.5h2.8m-2.8 7h2.8M20.5 5v14"/></symbol>
+ <symbol id="i-right" viewBox="0 0 24 24"><path d="M2 5h20M20.5 5v14H10V5M20 12H10m6.6-3.5h-2.8m2.8 7h-2.8M3.5 5v14"/></symbol>
+ <symbol id="i-table" viewBox="0 0 24 24"><rect x="2.5" y="9" width="19" height="3.7" rx="1.4"/><path d="M4.5 13v6m15-6v6M5 17h14M7 9 6.2 4.5h6L11.6 9m.5-4h1.2c2.8 0 2.5 3.2-.5 3.2h-.9"/></symbol>
+ <symbol id="i-disk" viewBox="0 0 24 24"><rect x="3" y="3" width="18" height="14" rx="2"/><path d="M9 21h6m-3-4v4M8 10l2.6 2.5L16 7"/></symbol>
+ <symbol id="i-more" viewBox="0 0 24 24"><path d="M5 5h14M5 12h14M5 19h14M9 3v4m6 3v4m-5 3v4"/></symbol>
+ <symbol id="i-sun" viewBox="0 0 24 24"><circle cx="12" cy="12" r="4.3"/><path d="M12 1.8V4m0 16v2.2M1.8 12H4m16 0h2.2M4.8 4.8l1.5 1.5m11.4 11.4 1.5 1.5M4.8 19.2l1.5-1.5M17.7 6.3l1.5-1.5"/></symbol>
+ <symbol id="i-moon" viewBox="0 0 24 24"><path d="M20.9 14.1A9.2 9.2 0 1 1 9.7 3.1 7.7 7.7 0 0 0 20.9 14.1Z"/><path d="M17.3 2.7V8m-2.65-2.65h5.3"/></symbol>
+ <symbol id="i-minus" viewBox="0 0 24 24"><path d="M5 12h14"/></symbol>
+ <symbol id="i-clean" viewBox="0 0 24 24"><path d="M5 3.5h14A1.5 1.5 0 0 1 20.5 5v14a1.5 1.5 0 0 1-1.5 1.5H5A1.5 1.5 0 0 1 3.5 19V5A1.5 1.5 0 0 1 5 3.5Z M3.5 15l5-5 8 10m-4-6 3.5-3 4.5 4.5"/><circle cx="15" cy="7.6" r="1.35"/></symbol>
+ <symbol id="i-calendar" viewBox="0 0 24 24"><rect x="3.5" y="5" width="17" height="16" rx="2.6"/><path d="M7.5 2.8v4.3m9-4.3v4.3M3.5 10h17M8 14h3m-3 3h6"/></symbol>
+ <symbol id="i-star" viewBox="0 0 24 24"><path d="m12 2.6 3 6.1 6.8 1-4.9 4.7 1.2 6.7-6.1-3.2-6.1 3.2 1.2-6.7-4.9-4.7L9 8.7Z"/></symbol>
+ <symbol id="i-find" viewBox="0 0 24 24"><circle cx="10.25" cy="10.25" r="6.95"/><path d="m15.3 15.3 5.5 5.5"/></symbol>
+ <symbol id="i-move" viewBox="0 0 24 24"><path d="M3 8h16l-4-4m6 12H5l4 4M19 8l-4 4M5 16l4-4"/></symbol>
+<symbol id="i-fridge" viewBox="0 0 24 24"><rect x="5" y="2.5" width="14" height="19" rx="2"/><path d="M5 12h14m-14 4h14M8 6v3m0 9v1m4-13h4v3h-4z"/></symbol>
+ <symbol id="i-bag" viewBox="0 0 24 24"><path d="M8.5 5C8.5 1 15.5 1 15.5 5M4 19v-6.5a8 8 0 0 1 16 0V19q0 2.5-2.5 2.5h-11Q4 21.5 4 19Z"/><rect x="7.3" y="13.8" width="9.4" height="5" rx="1.4"/><path d="M9.5 9h5M2 14v5m20-5v5"/></symbol>
+ <symbol id="i-case" viewBox="0 0 24 24"><rect x="4" y="6.4" width="16" height="14" rx="2.3"/><path d="M9 6V2.5h6V6M7.5 21v1m9-1v1M8 10v7m4-7v7m4-7v7"/></symbol>
+ <symbol id="i-cup" viewBox="0 0 24 24"><path d="M5 7.5h14L17.3 21h-10L5.5 7.5M3.5 7.5l1-3H6l1-2h10l1 2h1.5l1 3zM6 11h12M7 17h10"/><path d="M6 4.5h12"/></symbol>
+ <symbol id="i-menu" viewBox="0 0 24 24"><rect x="4" y="2.5" width="16" height="19" rx="2"/><path d="M7.5 16H17M8 13c0-6 8-6 8 0M7 13h10M12 8V6.4"/></symbol>
+ <symbol id="i-cat" viewBox="0 0 24 24"><path d="M4.5 4l5 3q2.5-.85 5 0l5-3 .6 7a8 8 0 0 1-16.2 0L4.5 4Z M8.5 12v1m7-1v1m-4 2 1 0M6 15l-4 1m20 0-4-1"/></symbol>
+ <symbol id="i-dog" viewBox="0 0 24 24"><path d="M5 10Q5 1 12 5q7-4 7 5l2 3q0 6-9 7-9-1-9-7l2-3zM7 6l-4 3-1 4 3 1m12-8 4 3 1 4-3 1M8.5 10v1m7-1v1M10 14h4l-2 2zM11 17v1.5a1 1 0 1 0 2 0V17"/></symbol>
+ <symbol id="i-paw" viewBox="0 0 24 24"><ellipse cx="8.7" cy="5.7" rx="1.8" ry="2.6"/><ellipse cx="15.5" cy="5.7" rx="1.8" ry="2.6"/><ellipse cx="4" cy="10.5" rx="1.7" ry="2.2"/><ellipse cx="20" cy="10.5" rx="1.7" ry="2.2"/><path d="M6 15c4-6 8-6 12 0 2.8 5-1.2 6-3 5l-3-.7-3 .7c-1.8 1-5.8 0-3-5Z"/></symbol>
+ <symbol id="i-cam" viewBox="0 0 24 24"><path d="M4 7h3l2-3h6l2 3h3q2 0 2 2v9q0 2-2 2H4q-2 0-2-2V9q0-2 2-2Z"/><circle cx="12" cy="13" r="4"/></symbol>
+ <symbol id="i-shelf" viewBox="0 0 24 24"><rect x="3" y="3" width="7" height="7" rx="2"/><rect x="14" y="3" width="7" height="7" rx="2"/><rect x="3" y="14" width="7" height="7" rx="2"/><rect x="14" y="14" width="7" height="7" rx="2"/></symbol>
+ <symbol id="i-sunset" viewBox="0 0 24 24"><path d="M2 17h20M5 20h14M7 14a5 5 0 0 1 10 0M12 2v4m-8 0 2 2M2 13h2m16 0h2m-4-5 2-2"/></symbol>
+ <symbol id="i-cloud" viewBox="0 0 24 24"><path d="M6.5 17h11A4.5 4.5 0 1 0 16 8a6 6 0 0 0-11.5 1A4 4 0 0 0 6.5 17Z"/></symbol>
+ <symbol id="i-rain" viewBox="0 0 24 24"><path d="M6 14h12a4 4 0 1 0-1-8A6 6 0 0 0 6 7a3.5 3.5 0 0 0 0 7ZM7 17l-1 3m6-3-1 4m6-4-1 3"/></symbol>
+ <symbol id="i-snow" viewBox="0 0 24 24"><path d="M12 2v20M3.4 7l17.2 10m-17.2 0L20.6 7M9.3 4.5l2.7 2 2.7-2M9.3 19.5l2.7-2 2.7 2M4 10l3.5-.6-.4-3.3M20 14l-3.5.6.4 3.3M4 14l3.5.6-.4 3.3M20 10l-3.5-.6.4-3.3"/></symbol>
+ <symbol id="i-focus" viewBox="0 0 24 24"><path d="M3 16v-4a9 9 0 0 1 18 0v4M3 14q0-2 2-2h2v8H5q-2 0-2-2zm18 0q0-2-2-2h-2v8h2q2 0 2-2z"/></symbol>
+ <symbol id="i-volume" viewBox="0 0 24 24"><path d="M3 9h4l5-5v16l-5-5H3zm13-1q4 4 0 8m3-11q6 7 0 14"/></symbol>
+ <symbol id="i-music" viewBox="0 0 24 24"><path d="M9 17V6l11-3v12M9 10l11-3"/><ellipse cx="6" cy="18" rx="3" ry="2.4"/><ellipse cx="17" cy="15" rx="3" ry="2.4"/></symbol>
+ <symbol id="i-play" viewBox="0 0 24 24"><path d="M6 3l14 9-14 9Z"/></symbol>
+ <symbol id="i-pause" viewBox="0 0 24 24"><path d="M8 4v16m8-16v16" stroke-width="3.3"/></symbol>
+ <symbol id="i-love" viewBox="0 0 24 24"><path d="M12 21 4 13C-2 6 6-1 12 6c6-7 14 0 8 7Z"/></symbol>
+ <symbol id="i-food" viewBox="0 0 24 24"><path d="M2 12h20q-2 8-10 8T2 12Zm4 0q-1-6 5-5 5-6 8 1M9 20h6"/></symbol>
+ <symbol id="i-call" viewBox="0 0 24 24"><path d="M14 4v15L4 15V8l10-4ZM5 16l2 5 3-1-1.2-3m9-9q3 3.5 0 7m2-10q5 6.5 0 13"/></symbol>
+ <symbol id="i-time" viewBox="0 0 24 24"><circle cx="12" cy="12" r="9"/><path d="M12 7v5l3 2"/></symbol>
+ <symbol id="i-lamp" viewBox="0 0 24 24"><path d="M7 4h10l3 10H4L7 4Zm5 10v7m-4 0h8M6 14v3"/></symbol>
+ </defs>
+</svg>
+<header class="topbar">
+ <div class="brand">
+  <svg aria-hidden="true" class="brandmark" viewBox="0 0 36 40"><path d="M3.5 36V17a14.5 14.5 0 0 1 29 0v19z M8 36V17a10 10 0 0 1 20 0v19M8 24h20m-10 0v12M2 36h32"/><path d="M20.3 11.4a4.6 4.6 0 0 1-5.5 6.8 5.1 5.1 0 1 0 5.5-6.8Z" fill="currentColor" stroke="none"/></svg>
+  <h1>夜栖<span>NIGHT HAVEN</span></h1>
+ </div>
+ <div class="seg" role="group" aria-label="房间视图">
+  <button id="main" aria-pressed="false">3D 直排</button>
+  <button id="plan" aria-pressed="false">3D L 形</button>
+  <button id="gallery" aria-pressed="true" class="active">高清镜头</button>
+ </div>
+ <div class="tools">
+  <button id="things" class="toolLabel" aria-label="物件清单" title="物件清单"><svg><use href="#i-shelf"/></svg><span>物件</span></button>
+  <button id="pets" class="justIcon" aria-label="猫狗伙伴" title="猫狗伙伴"><svg><use href="#i-paw"/></svg></button>
+  <button id="sound" class="justIcon" aria-label="声音与音乐" title="声音与音乐"><svg><use href="#i-volume"/></svg></button>
+  <button id="tools" class="justIcon" aria-label="房间工具" title="房间工具"><svg><use href="#i-more"/></svg></button>
+  <button id="dueShortcut" title="查看今天到期和已逾期的待办" hidden><svg><use href="#i-calendar"/></svg><span id="dueAmount"></span></button>
+  <button id="overview" aria-haspopup="dialog" title="全部待办"><svg><use href="#i-tasks"/></svg>待办<b id="pending">0</b></button>
+ </div>
+</header>
+<main id="stage" aria-label="夜栖互动房间">
+ <div id="world">
+ <figure id="photo">
+  <canvas id="matte" aria-hidden="true" hidden style="pointer-events:none"></canvas>
+  <img id="render" alt="夜栖房间全景" draggable="false">
+ </figure>
+ <canvas id="weatherFx" hidden aria-hidden="true"></canvas>
+ <div id="petLayer" aria-label="房间里的猫狗"></div><div id="heartFx" hidden aria-hidden="true"><svg><use href="#i-love"/></svg></div>
+ <canvas id="glow" hidden aria-hidden="true"></canvas>
+ <div class="legend" id="legend" hidden></div><div id="markers" aria-label="可点击的家具"></div>
+ </div>
+ <button id="objectName" tabindex="-1" hidden>
+   <span id="objectIcon"></span>
+   <span><strong id="furnitureName"></strong><span id="glimpse" hidden></span><small id="actionHint">点击编辑待办</small></span>
+   <svg class="go"><use href="#i-next"/></svg>
+ </button>
+ <div id="caption">
+   <div id="lighting">
+    <button id="sky" aria-haspopup="dialog" title="光景、天气与灯光"><svg><use href="#i-moon"/></svg><span>深夜</span></button>
+    <button id="focus" title="专注模式 · 隐藏界面并播放环境声"><svg><use href="#i-focus"/></svg><span>专注</span></button>
+   </div>
+   <span id="viewTitle"></span>
+ </div>
+ <div id="glass" role="group" aria-label="缩放与沉浸视图">
+    <button id="less" title="缩小 (−)" aria-label="缩小"><svg><use href="#i-minus"/></svg></button>
+    <button id="scaleHome" title="复位缩放或镜头 (0)" aria-label="复位缩放或镜头">100%</button>
+    <button id="more" title="放大 (+)" aria-label="放大"><svg><use href="#i-add"/></svg></button>
+    <button id="pinsToggle" title="隐藏互动标记" aria-label="显示互动标记" aria-pressed="true"><svg><use href="#i-dot"/></svg></button>
+    <button id="capture" title="保存房间截图 (S)" aria-label="保存房间截图"><svg><use href="#i-cam"/></svg></button>
+    <button id="quiet" title="沉浸模式 (I)" aria-label="沉浸模式" aria-pressed="false"><svg><use href="#i-clean"/></svg><span>退出沉浸</span></button>
+ </div>
+ <button id="daily" hidden title="查看今日待办">
+    <span id="miniDate"></span><span class="brief"><b id="briefTitle"></b><small id="briefText"></small></span>
+    <span id="dailyNumber"></span><svg><use href="#i-next"/></svg>
+ </button>
+ <div id="load3d" role="status" hidden><i></i><span id="loadProgress">正在打开 3D 房间</span></div>
+ <div id="waitingShot" role="status" hidden><span id="waitingText"></span><button id="retryImage" hidden>重试</button></div>
+ <button class="arr" id="prev" aria-label="上一张" title="上一张"><svg><use href="#i-next"/></svg></button>
+ <button class="arr" id="next" aria-label="下一张" title="下一张"><svg><use href="#i-next"/></svg></button>
+ <div id="outing" hidden><svg><use href="#i-paw"/></svg><span id="outingText" role="status"></span><button type="button" id="watchPet">看近些</button></div>
+ <div id="help"><svg><use href="#i-dot"/></svg><span id="helpText">轻点物件打开记录</span></div>
+ <button id="measureText" hidden title="退出量距"></button>
+ <div role="status" class="sr" id="announce"></div>
+</main>
+<footer class="footbar">
+ <button id="openAngles" aria-label="查看全部镜头" title="查看全部镜头"><svg><use href="#i-shelf"/></svg><span id="counter">01 <em>/</em> 13</span><span class="allViewText">全部</span></button>
+ <nav id="views" aria-label="镜头"></nav>
+ <button id="reset" aria-label="回到默认视角" title="回到默认视角"><svg><use href="#i-reset"/></svg><span>复位</span></button>
+</footer>
+<dialog class="paper" id="anglePanel" aria-labelledby="angleTitle">
+ <div class="cardHead"><div class="largeIcon"><svg><use href="#i-cam"/></svg></div><div class="cardText"><div class="kicker" id="angleMode">高清视角</div><h2 id="angleTitle">全部镜头</h2></div>
+  <button type="button" id="angleClose" class="close" aria-label="关闭全部镜头"><svg><use href="#i-close"/></svg></button>
+ </div>
+ <div class="scrollArea" id="angleList"></div>
+</dialog>
+<dialog class="paper" id="sheet" aria-labelledby="dimHeading">
+ <button id="close" class="close" aria-label="关闭尺寸"><svg><use href="#i-close"/></svg></button>
+ <h2 id="dimHeading">房间尺寸 <small>单位为米</small></h2>
+ <dl>
+  <dt>室内净尺寸</dt><dd>7.071 × 7.071 × 3.30</dd>
+  <dt>落地窗</dt><dd>6.70 × 3.05</dd><dt>一体式长桌</dt><dd>6.20 × 0.85 × 0.75</dd>
+  <dt>直排沙发</dt><dd>3.20 × 0.95 × 0.80</dd><dt>L 形沙发</dt><dd>3.20 × 1.80 × 0.80</dd>
+  <dt>三抽柜与茶吧合计</dt><dd>2.40 × 0.60 × 2.10</dd><dt>移动茶几</dt><dd>1.00 × 0.50 × 0.55</dd>
+  <dt>地毯</dt><dd>2.50 × 3.60</dd><dt>落地灯高度</dt><dd>1.50</dd>
+ </dl>
+ <p>直排版参考效果图，沙发在右。L 形版参考平面图，沙发在左。主要尺寸取自图示，未标注的细节按比例估算。柜组尺寸不含拉手和相邻书架。</p>
+ <p>在 3D 模式下选择量距工具，依次点选模型表面两点，即可查看直线距离。放大画面有助于准确选点。</p>
+</dialog>
+<dialog id="planner" class="paper" aria-labelledby="cardTitle">
+ <div class="cardHead">
+   <div id="cardIcon"></div><div class="cardText"><div class="kicker" id="cardKind">待办清单</div><h2 id="cardTitle"></h2></div>
+   <button id="renameTask" class="nameEdit" type="button" aria-label="修改物件名称" title="修改物件名称"><svg><use href="#i-edit"/></svg></button>
+   <button id="dismiss" class="close" aria-label="关闭待办卡片"><svg><use href="#i-close"/></svg></button>
+ </div>
+ <div class="progress"><span id="progressTitle"></span><div class="track"><i id="bar"></i></div><span id="progressNo"></span></div>
+ <form class="composer" id="composer" autocomplete="off">
+  <div class="writeLine"><input id="newTask" type="text" maxlength="500" autocomplete="off" placeholder="写下一件待办…" aria-label="新增待办事项" enterkeyhint="done">
+  <button class="primary" id="create" type="submit"><svg><use href="#i-add"/></svg>添加</button></div>
+  <div id="newOptions"></div>
+ </form>
+ <div class="findLine" id="findLine" hidden>
+   <svg><use href="#i-find"/></svg>
+   <input type="search" id="findTask" placeholder="搜索待办或物件名称" autocomplete="off" aria-label="搜索所有待办" maxlength="500" enterkeyhint="search">
+   <button id="clearFind" title="清空搜索" aria-label="清空搜索" hidden><svg><use href="#i-close"/></svg></button>
+ </div>
+ <div class="switchLine" id="switchLine" role="group" aria-label="筛选待办" hidden></div>
+ <div class="scrollArea" id="scrollArea">
+   <div id="groupList"></div>
+   <ul id="entries" aria-label="待办事项列表"></ul>
+   <div id="nothing" hidden><svg><use href="#i-tasks"/></svg><strong id="emptyTitle">还没有待办</strong><span id="emptyText">在上方输入内容，点「添加」即可保存。</span></div>
+ </div>
+ <div id="notice" hidden role="status" aria-live="polite"><span id="noticeText"></span><button id="undo" hidden>撤销</button></div>
+ <div id="dataActions" hidden><small>含物件名称、待办、清单和饮品次数</small>
+   <button id="saveFile" title="导出自定义名称、待办、清单和饮品记录为 JSON"><svg><use href="#i-down"/></svg>导出全屋备份</button>
+   <button id="loadFile"><svg><use href="#i-upload"/></svg>合并备份</button>
+   <input id="importFile" type="file" accept=".json,application/json" hidden>
+ </div>
+ <div class="cardBase">
+   <span id="savedState" aria-live="polite"><svg><use href="#i-disk"/></svg><span id="saveHint">自动保存在此浏览器</span></span>
+   <button id="allTasks">全部待办 <svg><use href="#i-next"/></svg></button>
+   <button id="dataBtn" hidden>备份与恢复</button>
+ </div>
+</dialog>
+<dialog class="paper shelf" id="collectionPanel" aria-labelledby="collectionTitle">
+  <div class="cardHead">
+    <div id="storeIcon" class="largeIcon"></div>
+    <div class="cardText"><div class="kicker" id="storeKind"></div><h2 id="collectionTitle"></h2></div>
+    <button id="renameStore" class="nameEdit" type="button" aria-label="修改物件名称" title="修改物件名称"><svg><use href="#i-edit"/></svg></button>
+    <button type="button" id="closeRecords" class="close" aria-label="关闭物品卡片"><svg><use href="#i-close"/></svg></button>
+  </div>
+  <div class="storeBrief">
+     <span id="storeCount"></span>
+     <a class="miniMenu" href="https://cook.yunyoujun.cn/" rel="noreferrer" id="recipeLink" hidden><svg><use href="#i-menu"/></svg><span id="menuText">今日菜单</span><svg><use href="#i-up"/></svg></a>
+  </div>
+  <form autocomplete="off" id="recordComposer">
+    <input id="recordName" type="text" enterkeyhint="done" required maxlength="160">
+    <label id="initialCount" hidden><input id="recordAmount" value="1" type="number" min="0" max="999999999" step="1" inputmode="numeric" aria-label="起始次数"> 次</label>
+    <button class="primary" id="addRecord" aria-label="添加"><svg><use href="#i-add"/></svg><span>添加</span></button>
+  </form>
+  <div id="exampleDrinks" hidden><span>快速添加</span><button>瑞幸咖啡</button><button>喜茶</button><button>自制咖啡</button></div>
+  <div class="shelfMeta"><strong id="recordLabel"></strong><span id="recordHelp"></span><button id="chartMode" type="button" hidden></button><input type="search" id="lookupItem" placeholder="查找物品" aria-label="查找物品" autocomplete="off" hidden></div>
+  <div class="scrollArea" id="shelfPage">
+   <div id="rankPlot" role="group" aria-label="按饮品次数排列的柱状图" hidden></div><ol id="recordList"></ol>
+   <div id="shelfEmpty" hidden><div id="emptySign"></div><strong id="emptyRecord"></strong><p id="emptyExplain"></p></div>
+  </div>
+  <div id="recordNotice" role="status" hidden><span></span><button id="undoItem">撤销</button></div>
+  <div class="cardBase">
+   <span id="storeState"><svg><use href="#i-disk"/></svg><span>自动保存在此浏览器</span></span>
+   <button id="backupDesk">备份与恢复 <svg><use href="#i-next"/></svg></button>
+  </div>
+</dialog>
+<dialog class="paper console" id="roomPanel" aria-labelledby="panelTitle">
+ <div class="cardHead"><div class="largeIcon" id="panelIcon"></div><div class="cardText"><div class="kicker">夜栖 · 我的房间</div><h2 id="panelTitle">房间设置</h2></div><button class="close" id="panelClose" aria-label="关闭房间设置"><svg><use href="#i-close"/></svg></button></div>
+ <div class="switchLine" id="panelTabs">
+  <button class="tab" data-tab="things">物件</button><button class="tab" data-tab="sky">氛围</button><button class="tab" data-tab="sound">声音</button><button class="tab" data-tab="friends">伙伴</button><button class="tab" data-tab="tools">工具</button>
+ </div>
+ <div class="consoleBody scrollArea">
+  <section data-page="things">
+   <div class="thingIntro"><svg><use href="#i-edit"/></svg>点铅笔改名，点物件互动</div>
+   <div class="sectionName">收纳与饮品</div><div class="thingGrid" id="dailyObjects"></div>
+   <div class="sectionName">家具待办</div><div class="thingGrid" id="taskObjects"></div>
+   <div class="sectionName">和伙伴玩</div><div class="thingGrid" id="petObjects"></div>
+   <div class="sectionName">快捷入口</div><div class="thingGrid" id="webObjects"></div>
+  </section>
+  <section data-page="sky" hidden>
+   <div class="sectionTop"><b>光景</b><label class="toggle">跟随本机时间<input type="checkbox" id="timeSync"></label></div>
+   <div class="moods" id="moods"></div>
+   <div class="sectionTop"><b>窗外天气</b><label class="toggle">同步天气<input type="checkbox" id="weatherSync"></label></div>
+   <div class="choices" id="weatherButtons"></div>
+   <div id="weatherPane" hidden>
+    <form class="weatherSearch" id="cityForm"><input type="text" maxlength="60" autocomplete="off" id="city" placeholder="输入城市，如杭州" aria-label="城市名称"><button type="submit" id="findCity">查找</button></form>
+    <div id="cities"></div>
+    <div id="weatherReport" role="status"></div>
+    <small>仅在开启同步时，向 <a href="https://open-meteo.com/" rel="noopener noreferrer" target="_blank">Open-Meteo ↗</a> 发送所查城市名及城市坐标。每 30 分钟更新。</small>
+   </div>
+   <div class="sectionTop"><b>房间灯光</b><label class="toggle"><span id="lampTitle">开灯</span><input type="checkbox" id="lamp" checked></label></div>
+   <label class="slider"><span>亮度</span><input type="range" id="brightness" min="15" max="150" step="1" value="100"><output id="lightValue">100%</output></label>
+   <label class="slider"><span>色温</span><input type="range" id="temperature" min="2200" max="7200" step="100" value="3400"><output id="heatValue">3400 K</output></label>
+   <button class="subtle" id="lightReset"><svg><use href="#i-reset"/></svg>恢复深夜暖光</button>
+  </section>
+  <section data-page="sound" hidden>
+   <div class="sectionTop"><b>环境声音</b><button id="playAmbient"></button></div>
+   <div id="ambientButtons" class="choices"></div>
+   <label class="slider"><span>音量</span><input type="range" id="ambientVolume" min="0" max="100" value="32"><output id="ambientValue">32%</output></label>
+   <div class="sectionTop"><b>背景音乐</b><button id="pickMusic"><svg><use href="#i-music"/></svg>选择本地音乐</button></div>
+   <input type="file" id="musicFiles" accept="audio/*,.mp3,.m4a,.wav,.ogg,.flac,.aac" multiple hidden>
+   <div id="player">
+    <div class="trackName" id="trackTitle">尚未选择音乐</div>
+    <div class="trackBar"><button id="musicPrev" aria-label="上一首"><svg><use href="#i-next"/></svg></button><button id="musicToggle" aria-label="播放音乐"><svg><use href="#i-play"/></svg></button><button id="musicNext" aria-label="下一首"><svg><use href="#i-next"/></svg></button><input id="seek" type="range" min="0" max="100" value="0" aria-label="音乐播放进度"><small id="trackTime">0:00</small></div>
+    <div class="muted" id="trackInfo">本地播放，不上传文件。重新打开网页需重新选择。</div>
+   </div>
+   <label class="slider"><span>音量</span><input type="range" id="songVolume" min="0" max="100" value="40"><output id="songValue">40%</output></label>
+   <button id="beginFocus" class="wide"><svg><use href="#i-focus"/></svg>进入专注模式</button><p class="muted">隐藏界面并播放所选环境声。轻触空白处或按 Esc 退出。</p>
+   <div role="status" id="soundNote" class="muted"></div>
+  </section>
+  <section data-page="friends" hidden>
+   <div class="sectionTop"><b>家里的伙伴</b><label class="toggle">宠物声音<input type="checkbox" id="petSound" checked></label></div>
+   <div class="companionList" id="petList"></div>
+   <label class="rowToggle toggle">在房间显示猫狗伙伴<input type="checkbox" id="showPets" checked></label>
+   <label class="rowToggle toggle">自由散步、玩耍和休息<input type="checkbox" id="wander" checked></label>
+   <div class="sectionName">和伙伴玩</div><div class="thingGrid" id="playWith"></div>
+   <p class="muted">轻点房间里的玩具，伙伴就会过去玩。点猫狗可以摸摸、召唤或喂食。</p>
+  </section>
+  <section data-page="tools" hidden>
+   <div class="sectionName">查看房间</div><div id="viewTools" class="thingGrid">
+    <button id="measure" aria-pressed="false"><svg><use href="#i-measure"/></svg>两点量距</button>
+    <button id="info"><svg><use href="#i-info"/></svg>房间尺寸</button>
+    <button id="full"><svg><use href="#i-full"/></svg>切换全屏</button>
+    <button id="panelSnap"><svg><use href="#i-cam"/></svg>保存截图</button>
+    <button id="hideUI"><svg><use href="#i-clean"/></svg>隐藏界面</button>
+    <button id="returnHome"><svg><use href="#i-reset"/></svg>恢复视角</button>
+   </div>
+   <div class="sectionName">全屋记录</div><button id="goBackup" class="backupBtn"><svg><use href="#i-disk"/></svg>备份与恢复<svg><use href="#i-next"/></svg></button>
+   <p class="muted">名称、待办、物品和饮品保存在当前浏览器。换设备或网址时可用备份迁移，导入会保留已有内容。</p>
+   <div class="sectionName">键盘操作</div>
+   <div class="keyMap"><span>搜索待办</span><kbd>/</kbd><span>恢复镜头</span><kbd>0</kbd><span>循环光景</span><kbd>L</kbd><span>隐藏界面</span><kbd>I</kbd><span>保存截图</span><kbd>S</kbd><span>退出</span><kbd>Esc</kbd></div>
+  </section>
+ </div>
+</dialog>
+<dialog class="paper" id="petCard" aria-labelledby="petName">
+ <button id="renamePet" class="nameEdit" type="button" aria-label="修改伙伴名称" title="修改伙伴名称"><svg><use href="#i-edit"/></svg></button>
+  <button id="closePet" class="close" aria-label="关闭伙伴卡片"><svg><use href="#i-close"/></svg></button>
+ <div class="petPortrait"><img id="petImage" alt=""><div><div class="kicker" id="species"></div><h2 id="petName"></h2><div id="petState" role="status"></div></div></div>
+ <div class="petActs"><button data-pet-action="touch"><svg><use href="#i-love"/></svg>摸摸</button><button data-pet-action="call"><svg><use href="#i-call"/></svg>叫过来</button><button data-pet-action="feed"><svg><use href="#i-food"/></svg>喂食</button></div>
+</dialog>
+<dialog class="paper" id="namePanel" aria-labelledby="nameTitle">
+  <form id="labelForm" autocomplete="off">
+    <div class="cardHead"><div id="labelIcon" class="largeIcon"></div><div class="cardText"><div class="kicker" id="defaultLabel"></div><h2 id="nameTitle">修改物件名称</h2></div>
+    <button type="button" class="close" id="leaveName" aria-label="取消改名"><svg><use href="#i-close"/></svg></button></div>
+    <div class="nameField"><input id="newLabel" type="text" required maxlength="48" aria-label="新名称" enterkeyhint="done" dir="auto" autofocus><small id="labelLength"></small></div>
+    <div id="nameTip" role="status">改名会同步到房间和清单，保留已有记录。</div>
+    <div class="labelButtons"><button type="button" id="resetName"><svg><use href="#i-reset"/></svg>恢复原名</button><button type="button" id="cancelName">取消</button><button id="saveName" class="primary">保存</button></div>
+  </form>
+</dialog>
+<div id="toast" role="status" hidden></div>
+__MEDIA__
+<script type="application/json" id="shots">__GALLERY__</script>
+<script type="application/json" id="maps">__MAPS__</script>
+<script id="app">__BUNDLE__</script>
+<script id="data" type="application/octet-stream">__MODEL__</script>
+</body></html>

@@ -1,0 +1,13 @@
+node_modules/
+*.log
+*.tgz
+*.pem
+*.key
+*.pfx
+.env
+.env.*
+*.local
+夜栖全屋记录-*.json
+Night_Haven_3D.html
+.DS_Store
+Thumbs.db

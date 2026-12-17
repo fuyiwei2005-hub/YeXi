@@ -1,0 +1,104 @@
+.paper{--brown:#37291f;--fade:#857365;--sep:#66472926;--green:#305448;--base:#faf5ea;--accent:#885227;--warm:#efdac0;--amber:#985c2e;position:fixed;color-scheme:light;inset:0;width:min(448px,calc(100vw - 30px));margin:auto;padding:0;max-height:min(82dvh,700px);overflow:hidden;background:var(--base);color:var(--brown);border:1px solid #fffbf1e3;border-radius:21px;box-shadow:0 20px 80px #1008036b,0 4px 12px #130a0360;font-size:14px}
+.paper[open]{display:flex;flex-direction:column;animation:appear .2s ease-out}
+.paper::backdrop{background:#160d07a8;backdrop-filter:blur(4px)}
+.paper button{min-height:32px;padding:5px 9px;color:#715842;font-size:13px}
+.paper button:hover:not(:disabled){background:#78421610;color:#392114}
+.paper button:focus-visible{outline-width:2px;outline-offset:-1px}
+.paper button.close{position:absolute;right:16px;top:17px;width:34px;height:34px;border-radius:50%;padding:0;color:#765e4c}
+.paper .close svg{width:20px;height:20px}
+.paper h2{margin:0;font:600 23px/1.36 "STSong","SimSun",serif;letter-spacing:.026em}
+.paper h2 small{font:12px "Microsoft YaHei UI",sans-serif;color:#7b6352;margin-left:7px}
+#sheet{padding:25px 26px 12px;overflow:auto}
+dl{margin:18px 0 8px;display:grid;grid-template-columns:1fr auto}
+dt,dd{padding:9px 0;border-top:1px solid var(--sep);font-size:13px}
+dt{color:#796558}dd{margin-left:0;text-align:right;font-variant-numeric:tabular-nums}
+#sheet p{font:12px/1.78 "Microsoft YaHei UI",sans-serif;color:#715e4d;margin:6px 0 8px}
+.cardHead{display:flex;align-items:center;gap:14px;padding:26px 52px 13px 24px;background:linear-gradient(180deg,#f0e5d3,transparent)}
+#cardIcon,.miniIcon{width:52px;height:52px;color:#f7e5c0;background:var(--green);border:1px solid #fff6dc73;border-radius:15px;box-shadow:0 2px 4px #4a331314}
+#cardIcon svg{width:32px;height:32px;stroke-width:1.32}
+.kicker{font-size:11px;letter-spacing:.16em;color:#82684f;margin-bottom:2px}
+.progress{display:flex;align-items:center;gap:13px;font-weight:400;margin:5px 24px 19px;font-size:12px;color:#6d5c48}
+#progressNo{font-variant-numeric:tabular-nums;font-size:12px}
+.track{flex:1;background:#e7dfd1;border-radius:8px;height:5px;overflow:hidden}
+#bar{display:block;height:100%;width:0;background:var(--green);border-radius:8px;transition:width .22s}
+.composer{display:flex;margin:0 24px 13px;gap:10px;align-items:stretch}
+.paper input[type=text],.editInput{border-radius:9px;flex:1;min-width:0;width:100%;padding:10px 12px;line-height:1.5;color:#2e2821;background:#fffdf7;border:1px solid #daced0;box-shadow:0 1px 3px #44220607;user-select:text}
+.paper input[type=text]:focus{outline:none;border:1px solid #638771;box-shadow:0 0 0 3px #3f77501a}
+#newTask::placeholder{color:#938778}
+.paper button.primary{font-size:14px;border-radius:10px;color:#fff9ed;background:var(--green);padding:10px 15px;gap:4px}
+.paper button.primary:hover{background:#213f35;color:white}
+.scrollArea{overflow-y:auto;overscroll-behavior:contain;min-height:50px;padding:0 24px 10px;scrollbar-color:#c4b29b transparent;scrollbar-width:thin}
+#entries{list-style:none;padding:0;margin:0}
+.entry{display:flex;align-items:center;gap:8px;min-height:53px;border-bottom:1px solid var(--sep);padding:6px 0}
+.entry:last-child{border-bottom:0}
+.entry .label{flex:auto;white-space:pre-wrap;overflow-wrap:anywhere;min-width:0;max-width:100%;font:inherit;justify-content:flex-start;text-align:left;padding:7px 0;color:var(--brown);line-height:1.6;word-break:break-word}
+.entry button.label:hover{background:none;color:#305448}
+.entry .checkBox{position:relative;min-width:32px;min-height:40px;display:grid;place-items:center;cursor:pointer;margin-left:-6px;margin-right:-3px}
+.checkBox input{position:absolute;inset:0;z-index:1;appearance:none;margin:0;cursor:pointer;width:100%;height:100%;background:none;border:0}
+.checkBox input:focus-visible{outline:2px solid var(--amber);border-radius:7px}
+.checkBox svg{width:19px;height:19px;padding:1.5px;stroke-width:2.8;border-radius:6px;border:1.5px solid #aa977e;color:transparent;background:#fffcf4;transition:background .12s}
+.checkBox input:checked+svg{background:var(--green);border-color:var(--green);color:white}
+.entry.done .label{color:#938678;text-decoration:line-through;text-decoration-thickness:1px}
+.entry .actions{display:flex;align-items:center;gap:0;flex-shrink:0;margin-right:-6px}
+.entry .actions button{width:32px;height:35px;padding:0;color:#937f68}
+.entry .actions svg{width:17px;height:17px}
+.entry .actions button.doDelete:hover{color:#a44533;background:#a53b1414}
+.entry .editInput{padding:7px 8px;font-size:14px}
+.entry .actions button.confirmEdit{color:var(--green)}
+.entry .confirmEdit svg{stroke-width:2.5}
+#nothing{display:flex;align-items:center;justify-content:center;flex-direction:column;min-height:138px;padding:15px 0 20px;color:#826d53;text-align:center}
+#nothing svg{width:32px;height:32px;margin:0 0 9px;color:#a98861;stroke-width:1.3}
+#nothing strong{font-size:15px;font-weight:500;color:#5a493c}
+#nothing span{font-size:12px;margin-top:6px;line-height:1.7}
+#groupList{display:grid;gap:8px;padding-bottom:5px}
+#groupList button{width:100%;gap:11px;justify-content:flex-start;text-align:left;padding:12px;border:1px solid #e5dace;border-radius:12px;background:#fffdf6;box-shadow:0 2px 4px #4a331005;color:#3d3026}
+#groupList button:hover{background:#f3eadb;border-color:#c6b297}
+.miniIcon{width:39px;height:39px;border:0;box-shadow:none;border-radius:10px;background:#e5eadc;color:#345444}
+.miniIcon svg{width:25px;height:25px;stroke-width:1.42}
+.listRoom b,.listRoom small{display:block;overflow:hidden;white-space:nowrap;text-overflow:ellipsis}
+.listRoom{flex:1;min-width:0}
+.listRoom b{font-size:14px;font-weight:500}
+.listRoom small{font-size:12px;color:#827363;margin-top:2px}
+.listRoom+.count{font-size:12px;color:var(--green);min-width:22px;text-align:center;font-variant-numeric:tabular-nums}
+.count+svg{width:15px;color:#98836e}
+.cardBase{display:flex;align-items:center;justify-content:space-between;padding:11px 19px 11px 24px;border-top:1px solid var(--sep);background:#64482707;gap:5px}
+.cardBase button{gap:3px;color:var(--green);font-size:12px}
+.cardBase button svg{width:13px;height:13px;stroke-width:2}
+#savedState{display:flex;gap:6px;align-items:center;color:#796b5b;font-size:12px}
+#savedState.warn{color:#a13726}
+#savedState svg{width:16px;height:16px}
+#dataActions{display:flex;border-top:1px solid var(--sep);padding:6px 18px;align-items:center;justify-content:space-between}
+#dataActions svg{width:17px}
+#notice{display:flex;gap:8px;align-items:center;justify-content:space-between;min-height:37px;color:#fdf3dd;background:#3b483a;padding:5px 15px 5px 24px;font-size:12px}
+#notice button{color:#ffdb91}
+#notice button:hover{background:#fff2c923;color:#ffebbd}
+@media(max-width:600px){
+ .paper{border-radius:18px;max-height:calc(100dvh - 32px);width:min(420px,calc(100vw - 24px))}
+ .paper h2{font-size:21px}
+ .cardHead{padding:21px 48px 12px 18px}
+ #cardIcon{width:46px;height:46px}
+ .cardBase{padding:9px 11px 9px 17px}
+ #savedState,.cardBase button{font-size:11px}
+ .scrollArea{padding-inline:17px}
+ .composer{margin-inline:17px;gap:7px}
+ .progress{margin-inline:17px}
+ .paper input[type=text]{font-size:16px}
+ .paper button.primary{padding-inline:12px}
+ #nothing{min-height:118px}
+ .entry .actions button{width:35px;height:38px}
+ #sheet{padding:22px 19px 12px}
+}
+@media(max-height:500px){
+ .paper{max-height:calc(100dvh - 14px);border-radius:14px}
+ .cardHead{padding:9px 50px 6px 18px}
+ #cardIcon{width:34px;height:34px;border-radius:8px}
+ #cardIcon svg{width:22px;height:22px}
+ .kicker{display:none}
+ .paper .close{top:8px;right:14px}
+ .progress{margin:2px 18px 9px}
+ #nothing{min-height:58px;padding:4px 0}
+ #nothing svg{display:none}
+ .composer{margin:0 18px 8px}
+ .paper input[type=text]{padding-block:6px}
+ .cardBase{padding-block:2px}
+}
